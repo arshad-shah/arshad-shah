@@ -8,7 +8,7 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/arshadshah.com-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://arshadshah.com)
-[![SwiftChart](https://img.shields.io/badge/SwiftChart-5b8cff?style=for-the-badge&logoColor=white)](https://swiftchart.arshadshah.com)
+[![SwiftChart](https://img.shields.io/badge/SwiftChart-5b8cff?style=for-the-badge&logoColor=white)](https://docs.arshadshah.com/swiftchart/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arshadshah)
 [![Email](https://img.shields.io/badge/arshad@arshadshah.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arshad@arshadshah.com)
 
@@ -58,7 +58,7 @@ const focus = {
 23 chart types · React bindings · 6.6 KB brotli for a tree-shaken `LineChart` · rich click-event payload for drill-down / user-journey flows.
 
 [![npm](https://img.shields.io/npm/v/@arshad-shah/swift-chart?style=flat-square&logo=npm&color=cb3837&label=)](https://www.npmjs.com/package/@arshad-shah/swift-chart)
-[![docs](https://img.shields.io/badge/docs-live-5b8cff?style=flat-square)](https://swiftchart.arshadshah.com)
+[![docs](https://img.shields.io/badge/docs-live-5b8cff?style=flat-square)](https://docs.arshadshah.com/swiftchart/)
 [![bundle](https://img.shields.io/bundlephobia/minzip/@arshad-shah/swift-chart?style=flat-square&label=brotli&color=22c55e)](https://bundlephobia.com/package/@arshad-shah/swift-chart)
 
 </td>
@@ -85,7 +85,7 @@ Astronomical sun-position calculations · multi-language · live on the Play Sto
 One config, every browser · esbuild-powered dev server with 0-reload React Fast Refresh · first-party packages for storage, messaging, and Shadow-DOM-mounted content UIs.
 
 [![npm](https://img.shields.io/npm/v/extforge?style=flat-square&logo=npm&color=cb3837&label=)](https://www.npmjs.com/package/extforge)
-[![docs](https://img.shields.io/badge/docs-live-5B21B6?style=flat-square)](https://extforge.arshadshah.com)
+[![docs](https://img.shields.io/badge/docs-live-5B21B6?style=flat-square)](https://docs.arshadshah.com/extforge/)
 
 </td>
 <td width="50%" valign="top">
